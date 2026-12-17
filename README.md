@@ -164,10 +164,4 @@ python -m pytest -q tests
 
 The tests use mocked models and fixtures and make no network or API calls.
 
-## Cost
 
-\[TODO: total API cost of the full grid, Anthropic and OpenRouter.\]
-
-## License
-
-\[TODO: e.g. MIT for code, CC BY 4.0 for data.\]
