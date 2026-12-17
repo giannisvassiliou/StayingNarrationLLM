@@ -1,0 +1,27 @@
+{
+ "seeds": "experiments/seeds.tsv",
+ "kgs": [
+  "dbpedia",
+  "wikidata"
+ ],
+ "hops": 2,
+ "budget": 25,
+ "per_relation": 3,
+ "sentences": 8,
+ "selectors": [
+  "connected-random",
+  "ppr",
+  "connected-diverse"
+ ],
+ "modes": [
+  "graph_only",
+  "plain"
+ ],
+ "control_selector": "connected-diverse",
+ "closed_book": true,
+ "renamed_modes": [
+  "graph_only"
+ ],
+ "out": "exp",
+ "literal_slots": 3
+}

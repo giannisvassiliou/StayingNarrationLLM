@@ -1,0 +1,13 @@
+# audit, benchmark and analysis (any machine)
+anthropic>=0.40
+requests
+numpy
+pandas
+statsmodels
+tabulate
+openpyxl
+pytest
+# local writers via Hugging Face (GPU)
+torch
+transformers>=4.45
+accelerate

@@ -1,0 +1,7 @@
+{
+  "note": "Illustrative subset of DBpedia ontology axioms for offline tests.",
+  "subprop": {},
+  "domain": {"birthPlace": ["Animal"], "deathPlace": ["Animal"], "almaMater": ["Person"], "doctoralAdvisor": ["Scientist"], "spouse": ["Person"], "parent": ["Person"]},
+  "range": {"birthPlace": ["Place"], "almaMater": ["EducationalInstitution"], "doctoralAdvisor": ["Person"], "spouse": ["Person"], "country": ["Country"], "city": ["City"]},
+  "subclass": {"Scientist": ["Person", "Animal"], "Person": ["Animal"], "City": ["Settlement", "PopulatedPlace", "Place"], "Country": ["PopulatedPlace", "Place"], "EducationalInstitution": ["Organisation", "Agent"]}
+}
